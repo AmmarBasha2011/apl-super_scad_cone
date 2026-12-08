@@ -1,0 +1,20 @@
+{
+  "name": "super_scad_cone",
+  "package": "Super-SCAD-Cone",
+  "version": "1.0.0",
+  "title": "مكتبة super_scad_cone — مكتبة super_scad_cone للغة APL للغة APL",
+  "description": "مكتبة super_scad_cone للغة APL. كلمات عربية للغة APL تلف حزمة super_scad_cone.",
+  "entry": "super_scad_cone_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Super-SCAD-Cone"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "super_scad_cone"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-super_scad_cone"
+}
